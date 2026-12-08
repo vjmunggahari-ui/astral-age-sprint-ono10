@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 # Astral Age Sprint — build video.mp4 + keyframes.jpg from the 8 generated stills.
 # Stills: stills/media-generation-shot-N-*.png (AI-generated original art, 1152x2048).
+# FIX-1: shot 1 replaced with a stronger opening — the traveller raises the orb
+# (a captured galaxy) toward a colossal ringed planet; same purple cloak,
+# gold spiral sigil and orb, so shot 8 still matches him.
 # Each still becomes a ~5.6s shot with a slow zoom (zoompan, so every shot MOVES),
 # joined with 0.8s crossfades, over an original synth-pad drone made with ffmpeg.
 # Run from the repo root: bash build-video.sh
@@ -8,7 +11,7 @@
 set -euo pipefail
 
 SHOTS=(
-  "stills/media-generation-shot-1-0-c32c547a-d440-42b9-beca-2e1117ae4bd6.png"
+  "stills/media-generation-media-generation-shot-1-fix1-0-2d87fd8d-1b75-4124-a122-5f673ac39ec1.png"
   "stills/media-generation-shot-2-0-6379f695-2133-4128-8815-835317d3ec55.png"
   "stills/media-generation-shot-3-0-8936d684-fa9f-44d5-a2fb-e4213aee4221.png"
   "stills/media-generation-shot-4-0-a2ecd460-408c-4623-86a9-823590859df5.png"
